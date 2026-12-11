@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+forex-m5-bot/research/results/
+forex-m5-bot/data/
